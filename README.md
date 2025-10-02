@@ -7,7 +7,7 @@ as seen i don't have any extentions installed
 # How Harmful Extensions Work
 Harmful browser extensions can perform various malicious actions:
 
-    # Data Theft:
+ # Data Theft:
     Steal session cookies, usernames, passwords, browsing history, and financial information, according to WeLiveSecurity. 
 
    # Ad Injection:
