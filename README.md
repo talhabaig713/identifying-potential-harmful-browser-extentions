@@ -20,18 +20,20 @@ Harmful browser extensions can perform various malicious actions:
   Infiltrate your system by changing link destinations to download malware to your workstation, says Elastic
 # example
 <img width="317" height="159" alt="Untitled" src="https://github.com/user-attachments/assets/3e4b9dc6-bae8-42a3-a92e-8a5622f39d49" />
-<img width="317" height="159" alt="Untitled" src="https://github.com/user-attachments/assets/0cbea2fe-5be1-4c01-a319-7ab8c8e27e3f" />
+
 
 # How to Identify a Harmful Extension
 
    # Excessive Permissions:
     Watch out for extensions that request permissions beyond what their function requires, like access to all browsing data or the ability to modify content on any site you visit, notes CrowdStrike. 
+    
 ![Untitled](https://github.com/user-attachments/assets/d1f75a70-92b1-4a19-930f-92154dfd1a4b)
 
   # Suspicious Reviews:
   Look for patterns of negative reviews where users report odd behavior, data theft, or unexpected redirects, according to the University of California, Berkeley. 
   # Unsolicited Ads & Redirects:
   If your browser starts showing pop-ups or redirects you to strange websites without your input, it could be a sign of a malicious extension, notes CrowdStrike. 
+  
   ![images](https://github.com/user-attachments/assets/0ad2af8b-b47d-4188-8170-99ff0ef934ad)
 
 
